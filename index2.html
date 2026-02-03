@@ -9,6 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
     
     <style>
+        @import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
         /* =========================================
            1. CORE STYLES (MATCHING INDEX.HTML)
            ========================================= */
@@ -101,11 +102,11 @@
 
         /* --- TYPOGRAPHY (JUDUL DIKECILKAN) --- */
         .qa-title {
-            font-family: 'Montserrat', sans-serif;
+            font-family: "Pixelify Sans", sans-serif;
             font-weight: 900;
             font-size: clamp(2.5rem, 6vw, 5rem); 
             color: transparent;
-            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+            -webkit-text-stroke: 1px #00d4ff;
             text-transform: uppercase;
             position: relative;
             letter-spacing: -2px;
@@ -281,7 +282,7 @@
         @keyframes slowRotate { from { transform: translate(-50%, -50%) rotate(0deg); } to { transform: translate(-50%, -50%) rotate(360deg); } }
         @keyframes pulseRecord { 0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 68, 68, 0.7); } 70% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(255, 68, 68, 0); } 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 68, 68, 0); } }
 
-        .star { position: absolute; background: white; border-radius: 50%; opacity: 0; animation: twinkle 3s infinite ease-in-out; }
+        .star { position: absolute; background: #00d4ff; border-radius: 50%; opacity: 0; animation: twinkle 3s infinite ease-in-out; }
         @keyframes twinkle { 0%, 100% { opacity: 0.2; transform: scale(0.8); } 50% { opacity: 1; transform: scale(1.2); } }
 
 
